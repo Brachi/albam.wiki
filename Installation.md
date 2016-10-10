@@ -1,6 +1,6 @@
 ##Installation:
 
-1. Download and install [Blender](https://www.blender.org)
+1. Download and install the latest version of [Blender](https://www.blender.org)
 
 2. Download the latest version of [Albam](https://github.com/brachi/albam/releases). Keep the file zipped. 
 [Install as an addon](https://www.blender.org/manual/advanced/scripting/python/add_ons.html#installation-of-a-3rd-party-add-on) by going to **_File->User Preferences->Add-ons->Install from File_** and selecting the downloaded zip
