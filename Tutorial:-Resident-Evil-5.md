@@ -10,5 +10,13 @@ The game files that albam supports (.arc files) are located in nativePC_MT\Image
 3. Select some arc file(s) and click 'import item'
 
 ## Exporting
+
+### Checklist
+
+* All textures must be in dds format
+* Meshes must be triangulated
+* Scale, Rotation and Location of objects must be applied 
+
+
 1. From the Albam panel, select one item from the list to import
 2. Click export, and select the location, then save it
