@@ -11,7 +11,7 @@ The game files that albam supports (.arc files) are located in nativePC_MT\Image
 
 ## Exporting
 
-The export functionality only works for previously imported models. To mod a character or object in the game, first import it, replace textures and meshes, then export, directly to an arc file.
+The export functionality only works for previously imported models. To mod a character or object in the game, first import it, replace textures and meshes, then export, directly to an arc file. The only things that must not be deleted for exporting are the objects ending in .mod and .arc. All the rest can be safely deleted to be replaced.
 
 ### Checklist
 
