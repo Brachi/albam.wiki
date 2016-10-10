@@ -1,4 +1,4 @@
-##Installation:
+##Installation
 
 1. Download and install the latest version of [Blender](https://www.blender.org)
 
