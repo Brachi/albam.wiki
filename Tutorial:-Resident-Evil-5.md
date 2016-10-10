@@ -11,6 +11,8 @@ The game files that albam supports (.arc files) are located in nativePC_MT\Image
 
 ## Exporting
 
+The export functionality only works for previously imported models. To mod a character or object in the game, first import it, replace textures and meshes, then export, directly to an arc file.
+
 ### Checklist
 
 * All textures must be in dds format
@@ -18,5 +20,3 @@ The game files that albam supports (.arc files) are located in nativePC_MT\Image
 * Scale, Rotation and Location of objects must be applied 
 
 
-1. From the Albam panel, select one item from the list to import
-2. Click export, and select the location, then save it
