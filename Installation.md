@@ -1,9 +1,9 @@
-##Installation
+## Installation
 
-1. Download and install the latest version of [Blender](https://www.blender.org)
+1. Download and install the latest version of [Blender](https://www.blender.org) (The addon was tested on Blender 3.6-4.1 version)
 
-2. Download the latest version of [Albam](https://github.com/brachi/albam/releases). Keep the file zipped. 
-[Install as an addon](https://www.blender.org/manual/advanced/scripting/python/add_ons.html#installation-of-a-3rd-party-add-on) by going to **_File->User Preferences->Add-ons->Install from File_** and selecting the downloaded zip
-3. The addon is located in the properties panel (N key)
+2. Download the latest version of [Albam](https://discord.com/channels/1008767651578925076/1008767651578925081) from our discord server. Keep the file zipped.
+3.  Install as an addon by going to **_File->User Preferences->Add-ons->Install from File_** and selecting the downloaded zip. The addon is located in the properties panel (N key)
 
-![](http://i67.tinypic.com/103vsx4.png)
+https://github.com/user-attachments/assets/350406cc-e48c-4686-b950-5b167ba81145
+
