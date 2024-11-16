@@ -10,6 +10,7 @@ The goal of this tool is to allow modders to focus on the art involved, making t
 * Resident Evil 6
 * Resident Evil Revelation
 * Resident Evil Revelation 2
+* Dragon's Dogma Dark Arisen
 
 ### With the current version you can:
 
