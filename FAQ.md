@@ -8,6 +8,4 @@ You need to do what it says - enable the Blender console to see the actual error
 
 https://github.com/user-attachments/assets/09d56f74-44aa-41ff-9eca-da6a77a63497
 
-With this error, you can go to our Discord server and ask for help in the support channel, or go to Issues and create a new report
-https://github.com/Brachi/albam/issues
-
+With this error, you can go to our Discord server and ask for help in the support channel, or go to [GitHub Issues](https://github.com/Brachi/albam/issues) and create a new bug report
