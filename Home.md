@@ -26,5 +26,6 @@ The goal of this tool is to allow modders to focus on the art involved, making t
 * play .lmt animations(experimental)
 
 ## Supported Blender versions
-In theory, it works fine with any version of Blender starting with 3.1 and newer but it was tested on 3.6-4.1 versions
+Albam 0.4  worked with Blender 3.1-4.5
+Albam 0.5  tested only on 4.5-5.2
 
