@@ -11,6 +11,7 @@ The goal of this tool is to allow modders to focus on the art involved, making t
 * Resident Evil Revelation
 * Resident Evil Revelation 2
 * Dragon's Dogma Dark Arisen
+* Devil May Cry 4 (2008)
 
 ### With the current version you can:
 
@@ -20,6 +21,8 @@ The goal of this tool is to allow modders to focus on the art involved, making t
 * add new meshes materials and textures
 * edit material properties as alpha transparency and detail map UV multiplier
 * generate complete new .mrl files
+* generate level collision .sbc files (RE5, DMC4, REV2, RE6)
+* generate navigation mesh .nav files (RE5)
 * play .lmt animations(experimental)
 
 ## Supported Blender versions
