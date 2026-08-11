@@ -9,3 +9,10 @@ You need to do what it says - enable the Blender console to see the actual error
 https://github.com/user-attachments/assets/09d56f74-44aa-41ff-9eca-da6a77a63497
 
 With this error, you can go to our Discord server and ask for help in the support channel, or go to [GitHub Issues](https://github.com/Brachi/albam/issues) and create a new bug report
+
+## Technical limitations of MTFramework games
+
+### Polycount
+
+The short answer is 65535 vertices per mesh group. What is a mesh group? That's a few meshes with the same `vertex format` value that are located one after the other in the list. The game merges them into one chunk. In the case of MTFW 2.0 games, it's easy to control by splitting this mesh group by a mesh-separator with a different `vertex format` value. Like 1 triangle mesh with "Bridge"(invisible in game) vertex formats can fix almost everything.
+For MTFW 1.5 (DMC4, RE5), it's way trickier because they have only 2 vertex formats: 4wt and 8 wt
