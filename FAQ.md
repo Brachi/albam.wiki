@@ -19,3 +19,12 @@ For MTFW 1.5 (DMC4, RE5), it's way trickier because they have only 2 vertex form
 
 <img width="514" height="482" alt="mesh_grouping" src="https://github.com/user-attachments/assets/b8cf5268-968b-46a1-b6af-e1fa52de3bfe" />
 
+For MTFW 2.0, setting the vertex format is pretty straightforward - it's here in Albam properties for the mesh tab
+
+<img width="378" height="408" alt="image" src="https://github.com/user-attachments/assets/b5eea2ea-ee4b-4ece-a1aa-75c579f86d5f" />
+
+For MTFW 1.5, the vertex format is set in 3 places `vtype` and `vskin` in the material tab, and `vdec` in the mesh tab. Those values will enable 8wt vertex format
+
+<img width="1065" height="442" alt="mod156_8wt копія" src="https://github.com/user-attachments/assets/ca223648-8aa0-41b9-8abe-af8bb683550f" />
+
+
