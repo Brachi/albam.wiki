@@ -16,3 +16,6 @@ With this error, you can go to our Discord server and ask for help in the suppor
 
 The short answer is 65535 vertices per mesh group. What is a mesh group? That's a few meshes with the same `vertex format` value that are located one after the other in the list. The game merges them into one chunk. In the case of MTFW 2.0 games, it's easy to control by splitting this mesh group by a mesh-separator with a different `vertex format` value. Like 1 triangle mesh with "Bridge"(invisible in game) vertex formats can fix almost everything.
 For MTFW 1.5 (DMC4, RE5), it's way trickier because they have only 2 vertex formats: 4wt and 8 wt
+
+<img width="514" height="482" alt="mesh_grouping" src="https://github.com/user-attachments/assets/b8cf5268-968b-46a1-b6af-e1fa52de3bfe" />
+
