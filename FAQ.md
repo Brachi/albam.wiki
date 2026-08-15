@@ -27,4 +27,7 @@ For MTFW 1.5, the vertex format is set in 3 places `vtype` and `vskin` in the ma
 
 <img width="1065" height="442" alt="mod156_8wt копія" src="https://github.com/user-attachments/assets/ca223648-8aa0-41b9-8abe-af8bb683550f" />
 
+### Texture map size
+There is no hard limit, but there is a recommendation not to use maps bigger than 2048x2048 pixels. You will not see a 4k texture on the screen (the game will use mipmaps in most cases), but this will certainly add some instability for a 32-bit game
+
 
