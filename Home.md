@@ -23,7 +23,7 @@ The goal of this tool is to allow modders to focus on the art involved, making t
 * generate complete new .mrl files
 * generate level collision .sbc files (RE5, DMC4, REV2, RE6)
 * generate navigation mesh .nav files (RE5)
-* play .lmt animations(experimental)
+* play and export .lmt animations(RE5)
 
 ## Supported Blender versions
 Albam 0.4  worked with Blender 3.1-4.5
